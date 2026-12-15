@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>أثر | منصة مجتمعية للإبلاغ عن مشكلات المرافق</title>
+    <meta
+      name="description"
+      content="شوفت مشكلة في منطقتك؟ قدّم بلاغ عن الطرق أو المرافق، وضّح مكانها، وارجع تابع حالتها من منصة أثر."
+    />
+    <meta
+      name="keywords"
+      content="أثر, بلاغات مجتمعية, الإبلاغ عن مشكلة, مشكلات الطرق, المرافق العامة, مصر"
+    />
+    <meta name="author" content="منصة أثر" />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#713747" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_EG" />
+    <meta property="og:site_name" content="أثر" />
+    <meta property="og:title" content="أثر | قدّم بلاغ عن مشكلة في منطقتك" />
+    <meta
+      property="og:description"
+      content="قدّم بلاغ عن مشكلة في طريق أو مرفق، حدّد مكانها، وارجع تابع آخر تحديث."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="أثر | منصة المشاركة المجتمعية" />
+    <meta
+      name="twitter:description"
+      content="قدّم بلاغ عن مشكلة في منطقتك وتابع حالته من مكان واحد."
+    />
+    <link rel="icon" type="image/svg+xml" href="ather-icon.svg?v=3" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "أثر",
+        "description": "منصة مجتمعية للإبلاغ عن مشكلات الطرق والمرافق ومتابعة أثر الحل.",
+        "inLanguage": "ar-EG",
+        "about": { "@type": "Organization", "name": "أثر" }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="ather.css" />
+    <link rel="stylesheet" href="ather-utilities.css" />
+  </head>
+  <body id="top" class="antialiased">
+    <div class="ambient-egypt" aria-hidden="true">
+      <span>𓂀</span><span>𓆣</span><span>𓇳</span><span>☥</span><span>𓊃</span
+      ><span>𓃀</span><span>𓋹</span><span>𓅓</span><span>𓆑</span><span>𓏏</span
+      ><span>𓉐</span><span>𓍯</span><span>𓄿</span><span>𓊹</span><span>𓎛</span
+      ><span>𓇋</span>
+    </div>
+    <aside id="ather-sidebar" class="ather-sidebar">
+      <div class="side-brand"><img src="ather-icon.svg?v=3" alt="أثر" /></div>
+      <a class="active" href="#top"
+        ><i class="fa-solid fa-house" aria-hidden="true"></i>الرئيسية</a
+      ><a href="#features"
+        ><i class="fa-solid fa-sparkles" aria-hidden="true"></i>المميزات</a
+      ><a href="#stats"
+        ><i class="fa-solid fa-list-check" aria-hidden="true"></i>إمكانيات
+        البلاغات</a
+      ><a href="#how-it-works"
+        ><i class="fa-solid fa-route" aria-hidden="true"></i>خطوات البلاغ</a
+      ><a href="#reports"
+        ><i class="fa-regular fa-file-lines" aria-hidden="true"></i>بلاغاتي
+        ومتابعتها</a
+      ><a href="#reports"
+        ><i class="fa-solid fa-plus" aria-hidden="true"></i>تقديم بلاغ</a
+      >
+      <div class="side-foot">كل بلاغ بيفرق<br />ومشاركتك بتساعد منطقتك</div>
+      <button
+        id="ather-sidebar-logout"
+        class="sidebar-logout"
+        type="button"
+        hidden
+      >
+        <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i
+        >تسجيل الخروج
+      </button>
+    </aside>
+    <button
+      id="ather-backdrop"
+      class="ather-backdrop"
+      aria-label="إغلاق القائمة"
+    ></button>
+    <!-- Navigation -->
+    <nav
+      class="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60"
+    >
+      <div class="h-1 hieroglyph-border"></div>
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <a
+            href="#top"
+            class="brand-lockup flex items-center gap-3 group"
+            aria-label="أثر - الرئيسية"
+          >
+            <img class="brand-logo-image" src="ather-icon.svg?v=3" alt="أثر" />
+          </a>
+
+          <div class="flex items-center gap-3">
+            <button
+              id="ather-mobile-menu"
+              class="inline-flex h-10 w-10 items-center justify-center rounded-lg border md:hidden"
+              aria-label="القائمة"
+            >
+              ☰
+            </button>
+            <div class="ather-account" id="ather-account" style="display: none">
+              <button
+                id="ather-account-trigger"
+                class="ather-account-trigger"
+                aria-label="فتح قائمة الحساب"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="8" r="3.4"></circle>
+                  <path d="M5.5 20a6.5 6.5 0 0 1 13 0"></path>
+                </svg>
+              </button>
+              <div id="ather-account-menu" class="ather-account-menu">
+                <div class="account-summary">
+                  <strong id="ather-account-name">أهلًا بك في أثر</strong
+                  ><small id="ather-account-email">حسابك ومساهماتك</small>
+                  <div
+                    id="ather-account-points"
+                    class="account-points"
+                    hidden
+                  ></div>
+                  <div
+                    id="ather-account-progress"
+                    class="account-progress"
+                    hidden
+                  >
+                    <i></i>
+                  </div>
+                </div>
+                <button id="ather-profile-edit">إعدادات الحساب</button
+                ><button id="ather-theme-menu">تبديل الوضع</button
+                ><a href="#reports">بلاغاتي</a
+                ><button id="ather-logout" class="account-logout">
+                  تسجيل الخروج
+                </button>
+              </div>
+            </div>
+            <div class="hidden md:flex items-center gap-6 ml-6">
+              <a
+                href="#features"
+                class="text-sm font-medium text-muted-foreground hover:text-[var(--pharaonic-gold)] transition-colors"
+                >المميزات</a
+              >
+              <a
+                href="#how-it-works"
+                class="text-sm font-medium text-muted-foreground hover:text-[var(--pharaonic-gold)] transition-colors"
+                >خطوات البلاغ</a
+              >
+              <a
+                href="#stats"
+                class="text-sm font-medium text-muted-foreground hover:text-[var(--pharaonic-gold)] transition-colors"
+                >إمكانيات البلاغات</a
+              >
+            </div>
+
+            <button
+              id="theme-toggle"
+              class="inline-flex h-10 w-10 items-center justify-center rounded-lg text-sm font-medium transition-all hover:bg-accent hover:text-accent-foreground border border-border/50"
+              aria-label="Toggle theme"
+            >
+              <svg
+                id="theme-toggle-dark-icon"
+                class="hidden h-5 w-5 text-[var(--pharaonic-gold)]"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+                ></path>
+              </svg>
+              <svg
+                id="theme-toggle-light-icon"
+                class="hidden h-5 w-5 text-[var(--pharaonic-gold)]"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+                ></path>
+              </svg>
+            </button>
+
+            <a
+              href="files/index.html#/"
+              class="nav-login-btn inline-flex items-center justify-center rounded-lg text-sm font-semibold transition-all h-10 px-5"
+            >
+              تسجيل الدخول
+            </a>
+            <a
+              href="files/index.html#/register"
+              class="nav-signup-btn inline-flex items-center justify-center rounded-lg text-sm font-semibold transition-all h-10 px-6"
+            >
+              إنشاء حساب
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="hero-section relative min-h-[90vh] flex items-center overflow-hidden"
+    >
+      <div class="container relative mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="text-center lg:text-right">
+            <div
+              class="inline-flex items-center gap-2 rounded-full border border-[var(--pharaonic-gold)]/30 bg-[var(--pharaonic-gold)]/5 px-4 py-2 mb-8"
+            >
+              <span class="text-sm font-medium text-[var(--pharaonic-gold)]"
+                >بلاغات المرافق في منطقتك</span
+              >
+            </div>
+
+            <h1
+              class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight mb-6 leading-tight"
+            >
+              <span class="block text-foreground">شوفت مشكلة؟</span>
+              <span class="hero-highlight">خلّي لها أثر إيجابي في المجتمع</span>
+            </h1>
+
+            <p
+              class="text-xl text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0 lg:mr-0 leading-relaxed"
+            >
+              قدّم بلاغ عن مشكلة في طريق أو إنارة أو مرفق، واكتب مكانها
+              وتفاصيلها عشان تتابعها من نفس المكان.
+            </p>
+
+            <div
+              class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
+            >
+              <a
+                id="hero-main-cta"
+                href="files/index.html#/register"
+                class="group inline-flex items-center justify-center rounded-xl text-base font-medium transition-all bg-gradient-to-r from-[var(--pharaonic-gold)] to-[#8b7355] text-white h-14 px-8 gap-2 shadow-xl hover:shadow-2xl hover:scale-105 pulse-glow"
+              >
+                قدّم بلاغ
+                <svg
+                  class="w-5 h-5 mr-1 rotate-180"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M13 7l5 5m0 0l-5 5m5-5H6"
+                  ></path>
+                </svg>
+              </a>
+              <a
+                href="#how-it-works"
+                class="inline-flex items-center justify-center rounded-xl text-base font-medium transition-all border-2 border-[var(--pharaonic-gold)]/50 text-foreground hover:border-[var(--pharaonic-gold)] hover:bg-[var(--pharaonic-gold)]/5 h-14 px-8 gap-2"
+              >
+                <svg
+                  class="w-5 h-5 text-[var(--pharaonic-gold)]"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"
+                  ></path>
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                  ></path>
+                </svg>
+                شوف الخطوات
+              </a>
+            </div>
+          </div>
+
+          <div class="relative">
+            <figure class="hero-ambient-art" aria-hidden="true">
+              <svg class="hero-shape" viewBox="0 0 480 480" focusable="false">
+                <defs>
+                  <linearGradient id="hs-main" x1="15%" y1="0%" x2="85%" y2="100%">
+                    <stop offset="0" stop-color="var(--c1)" />
+                    <stop offset=".55" stop-color="var(--c2)" />
+                    <stop offset="1" stop-color="var(--c3)" />
+                  </linearGradient>
+                  <radialGradient id="hs-glow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="var(--glow)" stop-opacity=".55" />
+                    <stop offset="1" stop-color="var(--glow)" stop-opacity="0" />
+                  </radialGradient>
+                  <radialGradient id="hs-sheen" cx="32%" cy="26%" r="55%">
+                    <stop offset="0" stop-color="var(--sheen)" stop-opacity=".38" />
+                    <stop offset="1" stop-color="var(--sheen)" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <circle cx="240" cy="240" r="236" fill="url(#hs-glow)" />
+                <g class="spin-a" fill="none" stroke="var(--ring)">
+                  <circle cx="240" cy="240" r="214" stroke-width="1.2" stroke-opacity=".55" stroke-dasharray="2 9" stroke-linecap="round" />
+                  <circle cx="240" cy="26" r="6" fill="var(--ring)" stroke="none" />
+                  <circle cx="454" cy="240" r="3.5" fill="var(--ring)" fill-opacity=".6" stroke="none" />
+                </g>
+                <g class="spin-b" fill="none" stroke="var(--ring)">
+                  <circle cx="240" cy="240" r="232" stroke-width="1" stroke-opacity=".3" />
+                  <circle cx="72" cy="404" r="5" fill="var(--ring)" stroke="none" />
+                  <circle cx="240" cy="8" r="3" fill="var(--ring)" fill-opacity=".6" stroke="none" />
+                </g>
+                <g class="float">
+                  <path fill="url(#hs-main)" d="M240 70 C330 70 410 140 410 240 C410 340 335 410 240 410 C145 410 70 340 70 240 C70 140 150 70 240 70Z">
+                    <animate attributeName="d" dur="14s" repeatCount="indefinite" values="M240 70 C330 70 410 140 410 240 C410 340 335 410 240 410 C145 410 70 340 70 240 C70 140 150 70 240 70Z; M250 62 C340 90 420 150 400 250 C385 350 320 420 235 408 C140 396 60 330 78 230 C92 140 160 40 250 62Z; M240 70 C330 70 410 140 410 240 C410 340 335 410 240 410 C145 410 70 340 70 240 C70 140 150 70 240 70Z" />
+                  </path>
+                  <path fill="url(#hs-sheen)" d="M240 70 C330 70 410 140 410 240 C410 340 335 410 240 410 C145 410 70 340 70 240 C70 140 150 70 240 70Z">
+                    <animate attributeName="d" dur="14s" repeatCount="indefinite" values="M240 70 C330 70 410 140 410 240 C410 340 335 410 240 410 C145 410 70 340 70 240 C70 140 150 70 240 70Z; M250 62 C340 90 420 150 400 250 C385 350 320 420 235 408 C140 396 60 330 78 230 C92 140 160 40 250 62Z; M240 70 C330 70 410 140 410 240 C410 340 335 410 240 410 C145 410 70 340 70 240 C70 140 150 70 240 70Z" />
+                  </path>
+                  <circle cx="240" cy="240" r="92" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.5" />
+                  <circle cx="240" cy="240" r="58" fill="#fff" fill-opacity=".08" />
+                  <circle cx="240" cy="240" r="6" fill="#fff" fill-opacity=".75" />
+                </g>
+                <g class="spin-c" fill="none" stroke="var(--ring)"><circle cx="240" cy="240" r="196" stroke-width=".8" stroke-opacity=".18" stroke-dasharray="1 13"/><circle cx="240" cy="44" r="3" fill="var(--ring)"/></g>
+                <g class="side-left" fill="none" stroke="var(--ring)" stroke-linecap="round"><path d="M28 110a68 68 0 0 1 58 40M38 92a90 90 0 0 1 76 52" stroke-width="1.5" stroke-opacity=".55"/><circle cx="58" cy="356" r="31" fill="url(#hs-main)" stroke="none"/><circle cx="49" cy="346" r="12" fill="url(#hs-sheen)" stroke="none"/><path d="M88 300h18m-9-9v18" stroke-width="2"/></g>
+                <g class="side-right" fill="none" stroke="var(--ring)" stroke-linecap="round"><rect x="402" y="130" width="42" height="42" rx="8" transform="rotate(28 423 151)" stroke-width="1.6" stroke-opacity=".8"/><rect x="414" y="142" width="18" height="18" rx="3" transform="rotate(28 423 151)" fill="var(--c2)" stroke="none"/><circle cx="430" cy="240" r="8" fill="var(--c2)" stroke="none"/><circle cx="392" cy="196" r="3" fill="var(--c1)" stroke="none"/><g fill="var(--ring)" stroke="none"><circle cx="400" cy="350" r="2.2"/><circle cx="416" cy="350" r="2.2"/><circle cx="432" cy="350" r="2.2"/><circle cx="400" cy="366" r="2.2"/><circle cx="416" cy="366" r="2.2"/><circle cx="432" cy="366" r="2.2"/><circle cx="400" cy="382" r="2.2"/><circle cx="416" cy="382" r="2.2"/><circle cx="432" cy="382" r="2.2"/></g><path d="M380 102h16m-8-8v16" stroke-width="2"/></g>
+              </svg>
+            </figure>
+          </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 scroll-indicator">
+          <a
+            href="#features"
+            class="flex flex-col items-center text-muted-foreground hover:text-[var(--pharaonic-gold)] transition-colors"
+          >
+            <span class="text-xs mb-2">اكتشف المزيد</span>
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 14l-7 7m0 0l-7-7m7 7V3"
+              ></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-muted/30 lotus-pattern">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <div
+            class="inline-flex items-center gap-2 rounded-full border border-[var(--pharaonic-gold)]/30 bg-[var(--pharaonic-gold)]/5 px-4 py-2 mb-6"
+          >
+            <span class="text-lg">𓆣</span>
+            <span class="text-sm font-medium text-[var(--pharaonic-gold)]"
+              >إمكانيات البلاغ</span
+            >
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
+            إيه اللي هتلاقيه في <span class="gold-shimmer">أثر</span>؟
+          </h2>
+          <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+            خلّينا تقديم البلاغ ومتابعته واضحين ومن غير خطوات كتير.
+          </p>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto"
+        >
+          <div
+            class="group relative rounded-2xl border border-border bg-card p-8 shadow-sm hover:shadow-xl transition-all hover:-translate-y-2"
+          >
+            <div
+              class="absolute top-0 right-0 w-20 h-20 bg-[var(--pharaonic-gold)]/5 rounded-bl-[100px]"
+            ></div>
+            <div class="relative">
+              <div
+                class="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] mb-6 shadow-lg group-hover:scale-110 transition-transform"
+              >
+                <svg
+                  class="h-7 w-7 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">حدّد مكان المشكلة</h3>
+              <p class="text-muted-foreground leading-relaxed">
+                اكتب الشارع أو أقرب علامة، واستخدم موقعك لو حابب.
+              </p>
+            </div>
+          </div>
+          <div
+            class="group relative rounded-2xl border border-border bg-card p-8 shadow-sm hover:shadow-xl transition-all hover:-translate-y-2"
+          >
+            <div
+              class="absolute top-0 right-0 w-20 h-20 bg-[var(--pharaonic-gold)]/5 rounded-bl-[100px]"
+            ></div>
+            <div class="relative">
+              <div
+                class="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] mb-6 shadow-lg group-hover:scale-110 transition-transform"
+              >
+                <svg
+                  class="h-7 w-7 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">تابع حالة بلاغك</h3>
+              <p class="text-muted-foreground leading-relaxed">
+                ارجع لصفحة بلاغاتي وشوف الحالة وآخر تحديث متسجل.
+              </p>
+            </div>
+          </div>
+          <div
+            class="group relative rounded-2xl border border-border bg-card p-8 shadow-sm hover:shadow-xl transition-all hover:-translate-y-2"
+          >
+            <div
+              class="absolute top-0 right-0 w-20 h-20 bg-[var(--pharaonic-gold)]/5 rounded-bl-[100px]"
+            ></div>
+            <div class="relative">
+              <div
+                class="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] mb-6 shadow-lg group-hover:scale-110 transition-transform"
+              >
+                <svg
+                  class="h-7 w-7 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z M15 13a3 3 0 11-6 0 3 3 0 016 0z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">ضيف صورة لو عندك</h3>
+              <p class="text-muted-foreground leading-relaxed">
+                الصورة بتوضح شكل المشكلة أكتر، وتقدر ترفقها مع البلاغ.
+              </p>
+            </div>
+          </div>
+          <div
+            class="group relative rounded-2xl border border-border bg-card p-8 shadow-sm hover:shadow-xl transition-all hover:-translate-y-2"
+          >
+            <div
+              class="absolute top-0 right-0 w-20 h-20 bg-[var(--pharaonic-gold)]/5 rounded-bl-[100px]"
+            ></div>
+            <div class="relative">
+              <div
+                class="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] mb-6 shadow-lg group-hover:scale-110 transition-transform"
+              >
+                <svg
+                  class="h-7 w-7 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">رتّب بلاغاتك</h3>
+              <p class="text-muted-foreground leading-relaxed">
+                راجع بلاغاتك وفلترها حسب الحالة بدل ما تدوّر عليها واحدة واحدة.
+              </p>
+            </div>
+          </div>
+          <div
+            class="group relative rounded-2xl border border-border bg-card p-8 shadow-sm hover:shadow-xl transition-all hover:-translate-y-2"
+          >
+            <div
+              class="absolute top-0 right-0 w-20 h-20 bg-[var(--pharaonic-gold)]/5 rounded-bl-[100px]"
+            ></div>
+            <div class="relative">
+              <div
+                class="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] mb-6 shadow-lg group-hover:scale-110 transition-transform"
+              >
+                <svg
+                  class="h-7 w-7 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">خطوات بسيطة</h3>
+              <p class="text-muted-foreground leading-relaxed">
+                نموذج عربي واضح تكتب فيه المشكلة والمكان والتفاصيل.
+              </p>
+            </div>
+          </div>
+          <div
+            class="group relative rounded-2xl border border-border bg-card p-8 shadow-sm hover:shadow-xl transition-all hover:-translate-y-2"
+          >
+            <div
+              class="absolute top-0 right-0 w-20 h-20 bg-[var(--pharaonic-gold)]/5 rounded-bl-[100px]"
+            ></div>
+            <div class="relative">
+              <div
+                class="flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] mb-6 shadow-lg group-hover:scale-110 transition-transform"
+              >
+                <svg
+                  class="h-7 w-7 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+                  ></path>
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3">أمان بياناتك</h3>
+              <p class="text-muted-foreground leading-relaxed">
+                تفاصيل البلاغ مرتبطة بحسابك عشان تتابع حالته وآخر تحديث.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prototype capabilities -->
+    <section id="stats" class="py-24 bg-background">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
+            إيه اللي تقدر تعمله دلوقتي؟
+          </h2>
+          <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+            دي الحاجات اللي تقدر تجرّبها في أثر دلوقتي.
+          </p>
+        </div>
+        <div class="capability-grid">
+          <article class="capability-card">
+            <span class="capability-icon"
+              ><i class="fa-solid fa-list-check" aria-hidden="true"></i
+            ></span>
+            <h3>اختار نوع المشكلة</h3>
+            <p>
+              إنارة، طرق وأرصفة، نضافة، مياه وصرف، مباني ومرافق، أو مشكلة تانية.
+            </p>
+          </article>
+          <article class="capability-card">
+            <span class="capability-icon"
+              ><i class="fa-solid fa-location-dot" aria-hidden="true"></i
+            ></span>
+            <h3>وضّح مكانها</h3>
+            <p>اكتب الشارع أو أقرب علامة، واستخدم موقعك أو الخريطة لو حابب.</p>
+          </article>
+          <article class="capability-card">
+            <span class="capability-icon"
+              ><i class="fa-regular fa-image" aria-hidden="true"></i
+            ></span>
+            <h3>ضيف صورة واشرح</h3>
+            <p>الصورة والوصف بيساعدوا اللي بيراجع البلاغ يفهم المشكلة.</p>
+          </article>
+          <article class="capability-card">
+            <span class="capability-icon"
+              ><i class="fa-solid fa-list" aria-hidden="true"></i
+            ></span>
+            <h3>ارجع تابع البلاغ</h3>
+            <p>شوف بلاغاتك، فلترها حسب الحالة، وراجع آخر تحديث متسجل.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-24 bg-background pharaonic-pattern">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <div
+            class="inline-flex items-center gap-2 rounded-full border border-[var(--pharaonic-gold)]/30 bg-[var(--pharaonic-gold)]/5 px-4 py-2 mb-6"
+          >
+            <span class="text-lg">𓋹</span>
+            <span class="text-sm font-medium text-[var(--pharaonic-gold)]"
+              >خطوات بسيطة</span
+            >
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
+            تقدّم بلاغك إزاي؟
+          </h2>
+          <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+            اكتب اللي حصل، وضّح المكان، وارجع تابع الحالة.
+          </p>
+        </div>
+
+        <div class="max-w-5xl mx-auto">
+          <div class="relative">
+            <div
+              class="hidden md:block absolute top-24 left-1/2 -translate-x-1/2 w-2/3 h-1 bg-gradient-to-r from-[var(--pharaonic-gold)] via-[#8b7355] to-[var(--pharaonic-gold)]"
+            ></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div class="relative group">
+                <div class="text-center">
+                  <div class="relative inline-flex">
+                    <div
+                      class="w-20 h-20 rounded-full bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] flex items-center justify-center text-white text-3xl font-bold shadow-xl group-hover:scale-110 transition-transform"
+                    >
+                      1
+                    </div>
+                  </div>
+                  <h3 class="text-xl font-bold mt-6 mb-3">اكتب البلاغ</h3>
+                  <p class="text-muted-foreground">
+                    اختار نوع المشكلة واكتب عنوانها ووصفها، وارفع صورة لو متاحة.
+                  </p>
+                </div>
+              </div>
+              <div class="relative group">
+                <div class="text-center">
+                  <div class="relative inline-flex">
+                    <div
+                      class="w-20 h-20 rounded-full bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] flex items-center justify-center text-white text-3xl font-bold shadow-xl group-hover:scale-110 transition-transform"
+                    >
+                      2
+                    </div>
+                  </div>
+                  <h3 class="text-xl font-bold mt-6 mb-3">وضّح المكان</h3>
+                  <p class="text-muted-foreground">
+                    اكتب أقرب شارع أو علامة، أو اختار موقعك بإذنك.
+                  </p>
+                </div>
+              </div>
+              <div class="relative group">
+                <div class="text-center">
+                  <div class="relative inline-flex">
+                    <div
+                      class="w-20 h-20 rounded-full bg-gradient-to-br from-[var(--pharaonic-gold)] to-[#8b7355] flex items-center justify-center text-white text-3xl font-bold shadow-xl group-hover:scale-110 transition-transform"
+                    >
+                      3
+                    </div>
+                  </div>
+                  <h3 class="text-xl font-bold mt-6 mb-3">تابع الحالة</h3>
+                  <p class="text-muted-foreground">
+                    ارجع لبلاغاتي وشوف الحالة وآخر تحديث محفوظ في النظام.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-muted/50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+          <div id="cta-panel" class="relative rounded-3xl overflow-hidden">
+            <div class="relative p-12 md:p-16 text-center">
+              <div class="text-6xl mb-6 float-animation">𓂀</div>
+              <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
+                شوفت مشكلة في منطقتك؟
+              </h2>
+              <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+                سجّل بلاغ واضح، وارجع تابع تفاصيله من نفس المكان.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a
+                  id="footer-main-cta"
+                  href="files/index.html#/register"
+                  class="inline-flex items-center justify-center rounded-xl text-base font-medium transition-all bg-white text-[#1a1410] hover:bg-gray-100 h-14 px-8 gap-2 shadow-xl hover:shadow-2xl hover:scale-105"
+                >
+                  <span class="text-xl">☥</span>
+                  سجّل حساب جديد
+                </a>
+                <a
+                  id="footer-secondary-cta"
+                  href="files/index.html#/"
+                  class="inline-flex items-center justify-center rounded-xl text-base font-medium transition-all border-2 border-white text-white hover:bg-white/10 h-14 px-8"
+                >
+                  تسجيل الدخول
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reports" class="py-24 report-workspace">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="section-kicker">مشاركتك بتفرق</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-4 mb-3">
+            سجّل بلاغك وتابع اللي حصل
+          </h2>
+          <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
+            جرّب تسجّل بلاغ، أو تابع بلاغ كنت سجلته قبل كده من هنا.
+          </p>
+        </div>
+        <div class="report-grid">
+          <form class="report-card" id="report-form">
+            <h3 class="text-2xl font-bold mb-2">تقديم بلاغ</h3>
+            <p class="text-muted-foreground mb-6">
+              احكي لنا المشكلة وحدد نوعها.
+            </p>
+            <label
+              >عنوان المشكلة<input
+                name="title"
+                required
+                maxlength="90"
+                placeholder="مثال: عمود إنارة مش شغال"
+            /></label>
+            <fieldset class="category-field">
+              <legend>نوع المشكلة</legend>
+              <div class="category-options">
+                <label class="category-choice"
+                  ><input
+                    type="radio"
+                    name="category"
+                    value="إنارة"
+                    required
+                  /><span class="category-mark" aria-hidden="true">☼</span
+                  ><span>إنارة</span></label
+                >
+                <label class="category-choice"
+                  ><input
+                    type="radio"
+                    name="category"
+                    value="طرق وأرصفة"
+                    required
+                  /><span class="category-mark" aria-hidden="true">⌁</span
+                  ><span>طرق وأرصفة</span></label
+                >
+                <label class="category-choice"
+                  ><input
+                    type="radio"
+                    name="category"
+                    value="نظافة"
+                    required
+                  /><span class="category-mark" aria-hidden="true">♲</span
+                  ><span>نظافة</span></label
+                >
+                <label class="category-choice"
+                  ><input
+                    type="radio"
+                    name="category"
+                    value="مياه وصرف"
+                    required
+                  /><span class="category-mark" aria-hidden="true">≈</span
+                  ><span>مياه وصرف</span></label
+                >
+                <label class="category-choice"
+                  ><input
+                    type="radio"
+                    name="category"
+                    value="مبانٍ ومرافق"
+                    required
+                  /><span class="category-mark" aria-hidden="true">⌂</span
+                  ><span>مبانٍ ومرافق</span></label
+                >
+                <label class="category-choice"
+                  ><input
+                    type="radio"
+                    name="category"
+                    value="أخرى"
+                    required
+                  /><span class="category-mark" aria-hidden="true">＋</span
+                  ><span>أخرى</span></label
+                >
+              </div>
+            </fieldset>
+            <label
+              >المكان<input
+                id="report-location"
+                name="location"
+                required
+                maxlength="120"
+                placeholder="الشارع أو أقرب علامة"
+            /></label>
+            <div class="location-actions">
+              <button
+                class="location-access-button"
+                id="use-my-location"
+                type="button"
+              >
+                حدّد موقعي الحالي</button
+              ><button
+                class="map-open-button"
+                id="map-open"
+                type="button"
+                aria-expanded="false"
+              >
+                اختار مكان على الخريطة
+              </button>
+            </div>
+            <p class="location-status" id="location-status" aria-live="polite">
+              مش هنطلب موقعك غير لما تضغط الزر.
+            </p>
+            <div
+              class="map-picker"
+              id="map-picker"
+              role="application"
+              aria-label="خريطة توضيحية، اختار نقطة على الخريطة"
+            >
+              <div class="map-disclaimer">
+                الخريطة للتوضيح ومش بتعرض مكان حقيقي
+              </div>
+              <svg viewBox="0 0 420 190" class="picker-map" aria-hidden="true">
+                <path
+                  d="M-10 70C80 90 135 35 220 63s122 56 220 22M72-10c20 55 25 91 8 125s-15 58 7 90M270-10c-18 53-7 84 13 115s30 53 13 95M-10 155c75-35 135 1 205-16s128-32 235-6"
+                  class="picker-road"
+                />
+                <g class="picker-buildings">
+                  <rect x="120" y="24" width="58" height="29" rx="5" />
+                  <rect x="298" y="36" width="61" height="27" rx="5" />
+                  <rect x="118" y="111" width="67" height="29" rx="5" />
+                  <rect x="303" y="116" width="66" height="28" rx="5" />
+                </g>
+                <circle
+                  class="picker-pin"
+                  id="picker-pin"
+                  cx="220"
+                  cy="95"
+                  r="9"
+                /></svg
+              ><button
+                type="button"
+                id="map-pick-confirm"
+                class="map-pick-confirm"
+              >
+                اختار النقطة دي
+              </button>
+            </div>
+            <label
+              >تفاصيل إضافية<textarea
+                name="details"
+                rows="3"
+                maxlength="500"
+                placeholder="اشرح المشكلة باختصار"
+              ></textarea>
+            </label>
+            <button class="report-submit" type="submit">سجّل البلاغ</button>
+            <p class="form-note">البلاغات بتتسجل على الجهاز ده بس.</p>
+          </form>
+          <div class="report-card track-card">
+            <h3 class="text-2xl font-bold mb-2">متابعة بلاغ</h3>
+            <p class="text-muted-foreground mb-6">
+              أدخل رقم البلاغ الذي حصلت عليه بعد الإضافة.
+            </p>
+            <form id="track-form" class="track-form">
+              <label
+                >رقم البلاغ<input
+                  name="reportId"
+                  required
+                  placeholder="اكتب رقم البلاغ اللي ظهرلك" /></label
+              ><button class="report-submit" type="submit">
+                دوّر على البلاغ
+              </button>
+            </form>
+            <div id="report-result" class="report-result" aria-live="polite">
+              <div class="result-symbol">
+                <i class="fa-regular fa-folder-open" aria-hidden="true"></i>
+              </div>
+              <strong>لسه مفيش بلاغات</strong>
+              <p>بعد تسجيل البلاغ هيظهر رقمه وتفاصيله هنا.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+      <div class="footer-shell container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a href="#top" class="brand-lockup"><img class="brand-logo-image" src="ather-icon.svg?v=3" alt="أثر" /></a>
+          </div>
+          <div class="footer-col">
+            <h3>مشاركتك</h3>
+            <a href="#reports">تقديم بلاغ</a><a href="#reports">متابعة بلاغ</a>
+          </div>
+          <div class="footer-contact">
+            <span class="footer-contact-mark">𓋹</span>
+            <h3>صوتك بيفرق</h3>
+            <p>سجّل المشكلة واكتب مكانها، وارجع تابع بلاغك.</p>
+            <a class="footer-cta" href="#reports"
+              >سجّل بلاغ <span aria-hidden="true">←</span></a
+            >
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 أثر. جميع الحقوق محفوظة.</span
+          ><span>مساحة مجتمعية للمشاركة والمتابعة</span>
+        </div>
+      </div>
+    </footer>
+    <script src="ather.js" defer></script>
+  </body>
+</html>
+
+
